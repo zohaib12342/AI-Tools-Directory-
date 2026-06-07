@@ -1,0 +1,126 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding-bottom: 50px;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #222;
+    padding: 10px 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+.navbar span {
+    color: #fff;
+    margin-left: auto;
+}
+
+/* MAIN CONTENT */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    margin-bottom: 15px;
+    color: #111;
+}
+
+/* TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background: white;
+}
+
+table th, table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+table th {
+    background: #ddd;
+}
+
+/* FORMS */
+form input, form textarea, form select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button, .btn {
+    background: #007bff;
+    color: #fff !important;
+    padding: 10px 14px;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover, .btn:hover {
+    background: #0056b3;
+}
+
+/* CARDS */
+.card {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* COMMENTS SECTION */
+.comment-box {
+    padding: 10px;
+    background: #fff;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border-left: 4px solid #007bff;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: #fff;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* RESPONSIVE */
+@media only screen and (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+}
